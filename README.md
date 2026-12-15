@@ -4,13 +4,15 @@ Estudante de **Redes de Computadores no IFPB**, em João Pessoa, PB. Busco está
 
 ## Projetos e atividades
 
-### Laboratórios de redes — Cisco Packet Tracer
+### [Laboratório de quatro LANs — RIPv2](https://github.com/KyoErick/laboratorio-quatro-lans)
 
-Estudos práticos com topologias, roteadores e switches. Entre os trabalhos estão exercícios de redes locais, uma topologia de roteamento dinâmico e um laboratório identificado como **Quatro LANs — RIPv2**. Os arquivos estão em organização para documentação e publicação.
+Projeto no Cisco Packet Tracer com quatro roteadores, switches, computadores e servidores. O repositório reúne o arquivo .pkt, uma captura real da topologia, as configurações de RIP v2 observadas e testes de conectividade entre redes.
+
+Também realizo estudos de topologias e roteamento dinâmico, incluindo uma rede maior que permanece em revisão.
 
 ### Project Car Life — Roblox Studio
 
-Projeto de jogo automotivo desenvolvido e revisado com apoio de ferramentas de IA. O trabalho incluiu investigação de comportamento dos veículos, ajustes de direção e estabilidade, revisão de interface e preparação de material visual. O projeto possui versões de desenvolvimento e registros de gameplay.
+Projeto de jogo automotivo desenvolvido e revisado com apoio de ferramentas de IA. O trabalho incluiu investigação do comportamento dos veículos, ajustes de direção e estabilidade, revisão de interface e preparação de material visual.
 
 ## Formação e estudos
 
