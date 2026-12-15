@@ -1,16 +1,13 @@
-## Hi there 👋
+# Erick Henrique Oliveira Gomes
 
-<!--
-**KyoErick/KyoErick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Redes de Computadores no Instituto Federal da Paraíba (IFPB)**, em João Pessoa, PB. Busco estágio em redes, infraestrutura ou suporte de TI.
 
-Here are some ideas to get you started:
+## O que estudo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Redes:** endereçamento IP, DHCP e fundamentos de roteamento.
+- **Cisco Packet Tracer:** simulação de topologias e configuração de dispositivos de rede.
+- **Python:** fundamentos de programação.
+
+Minha formação complementar pela Cisco Networking Academy também inclui sistemas operacionais, hardware, suporte de TI e fundamentos de cibersegurança.
+
+[LinkedIn](https://www.linkedin.com/in/erick-henrique-oliveira-gomes-834598332/)
