@@ -6,9 +6,11 @@ Estudante de **Redes de Computadores no IFPB**, em João Pessoa, PB. Busco está
 
 ### [Laboratório de quatro LANs — RIPv2](https://github.com/KyoErick/laboratorio-quatro-lans)
 
-Projeto no Cisco Packet Tracer com quatro roteadores, switches, computadores e servidores. O repositório reúne o arquivo .pkt, uma captura real da topologia, as configurações de RIP v2 observadas e testes de conectividade entre redes.
+Projeto no Cisco Packet Tracer com quatro roteadores, switches, computadores e servidores. Inclui arquivo .pkt, captura da topologia e testes de conectividade.
 
-Também realizo estudos de topologias e roteamento dinâmico, incluindo uma rede maior que permanece em revisão.
+### [Laboratório de roteamento dinâmico](https://github.com/KyoErick/laboratorio-roteamento-dinamico)
+
+Topologia com seis roteadores, cinco LANs e um segmento de servidores. O projeto documenta rotas RIP, ajustes DHCP e testes ICMP, além de incluir o arquivo do simulador e uma captura real.
 
 ### Project Car Life — Roblox Studio
 
