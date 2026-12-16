@@ -1,25 +1,28 @@
 # Erick Henrique Oliveira Gomes
 
-Estudante de **Redes de Computadores no IFPB**, em João Pessoa, PB. Busco estágio em redes, infraestrutura ou suporte de TI.
+Estudo **Redes de Computadores no IFPB**, em João Pessoa (PB), e busco estágio em **redes, infraestrutura ou suporte de TI**.
 
-## Projetos e atividades
+Uso o Cisco Packet Tracer para montar redes e investigar falhas de conectividade. Em um dos laboratórios, encontrei avisos de conflito de DHCP em cinco roteadores. A partir desse caso, criei um programa em Python para conferir as configurações antes de aplicá-las.
 
-### [Laboratório de quatro LANs — RIPv2](https://github.com/KyoErick/laboratorio-quatro-lans)
+[LinkedIn e certificações](https://www.linkedin.com/in/erick-henrique-oliveira-gomes-834598332/)
 
-Projeto no Cisco Packet Tracer com quatro roteadores, switches, computadores e servidores. Inclui arquivo .pkt, captura da topologia e testes de conectividade.
+## Projetos em destaque
 
-### [Laboratório de roteamento dinâmico](https://github.com/KyoErick/laboratorio-roteamento-dinamico)
+### [Auditor de DHCP em Python](https://github.com/KyoErick/auditor-dhcp)
 
-Topologia com seis roteadores, cinco LANs e um segmento de servidores. O projeto documenta rotas RIP, ajustes DHCP e testes ICMP, além de incluir o arquivo do simulador e uma captura real.
+Analisa trechos de configuração Cisco IOS e sinaliza gateways sem exclusão explícita, endereços inválidos e redes sobrepostas. Nos exemplos das cinco LANs, o resultado passou de **5 alertas para 0** após as exclusões. O repositório inclui os dois cenários e oito testes automatizados.
 
-### Project Car Life — Roblox Studio
+### [Diagnóstico de uma rede com seis roteadores](https://github.com/KyoErick/laboratorio-roteamento-dinamico)
 
-Projeto de jogo automotivo desenvolvido e revisado com apoio de ferramentas de IA. O trabalho incluiu investigação do comportamento dos veículos, ajustes de direção e estabilidade, revisão de interface e preparação de material visual.
+Revisei as tabelas de rotas RIP, investiguei a conectividade do PC23 e excluí os gateways dos pools DHCP. O relatório registra os resultados dos pings entre LANs e até o segmento de servidores, inclusive as perdas iniciais e os testes repetidos.
 
-## Formação e estudos
+### [Quatro LANs interligadas com RIPv2](https://github.com/KyoErick/laboratorio-quatro-lans)
 
-- **Redes:** endereçamento IP, DHCP e fundamentos de roteamento.
-- **Ferramentas:** Cisco Packet Tracer, Roblox Studio e fundamentos de Python.
-- **Cursos Cisco Networking Academy:** redes, Python, sistemas operacionais, hardware, suporte de TI e cibersegurança.
+Verifiquei as três LANs remotas aprendidas por cada roteador com `show ip route` e testei a comunicação entre computadores e servidores. Os dois laboratórios incluem arquivos `.pkt` e capturas das topologias.
 
-[LinkedIn — formação e certificações](https://www.linkedin.com/in/erick-henrique-oliveira-gomes-834598332/)
+## Formação e outras atividades
+
+- **Cisco Networking Academy** — estudos de redes, Python, sistemas operacionais, hardware, suporte de TI e cibersegurança.
+- **Project Car Life** — ajustes de direção e estabilidade de veículos e revisão da interface de um jogo automotivo no Roblox Studio.
+
+Usei ferramentas de IA como apoio no desenvolvimento do auditor e do jogo e na revisão dos laboratórios.
